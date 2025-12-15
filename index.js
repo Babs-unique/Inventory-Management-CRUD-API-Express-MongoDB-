@@ -1,11 +1,10 @@
 const express = require('express');
 const app = express();
+require("dotenv").config();
 const inventoryDB = require('./config/db');
 const routes = require('./routes/inventory.routes')
 const morgan = require('morgan');
-const dotenv=  require('dotenv');
 const port = process.env.PORT || 3000;
-dotenv.config();
 
 
 
